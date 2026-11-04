@@ -1,6 +1,6 @@
 # Dipson Mishra Portfolio
 
-A responsive, single-page portfolio for a data science and machine-learning student. It is built with plain HTML, CSS, and JavaScript—no framework or build step required.
+A single-page portfolio for a data science and machine-learning student. It is built with plain HTML, CSS, and JavaScript.
 
 ## Highlights
 
