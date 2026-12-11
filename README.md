@@ -1,41 +1,17 @@
 # Dipson Mishra Portfolio
 
-A single-page portfolio for a data science and machine-learning student. It is built with plain HTML, CSS, and JavaScript.
-
-## Highlights
-
-- Responsive sections for experience, projects, skills, and contact details
-- Persistent dark and light themes, controlled from the navigation bar
-- Accessible theme button labels and keyboard focus styles
-- Scroll-reveal and entrance animations that respect reduced-motion preferences
-- Smooth in-page navigation and a pointer-responsive hero decoration
-
-## Technology
-
-- HTML5
-- CSS3 custom properties, responsive layouts, transitions, and animations
-- Vanilla JavaScript for theme persistence and page interactions
-- Google Fonts: Inter and Space Grotesk
+A responsive single-page portfolio for Dipson Mishra, a Data Science student learning AI and machine learning engineering. Built with plain HTML, CSS, and JavaScript.
 
 ## Run locally
 
-Open `index.html` directly in a browser, or run any static file server from this directory.
+Open `index.html` in a browser, or serve this folder with any static file server.
 
 ## Publish with GitHub Pages
 
-1. Push this folder to a GitHub repository.
-2. In the repository, open **Settings → Pages** and select **Deploy from a branch**.
-3. Select the branch that contains these files (normally `main`) and the `/ (root)` folder, then save.
+Push this folder to a GitHub repository, then select **Settings → Pages → Deploy from a branch** and choose the root folder.
 
-GitHub Pages serves the portfolio at the site root and the FlyRank case study at
-`/flyrank.html`. The portfolio's FlyRank project card links to that page, and the
-case study links back to `index.html`. Both use relative paths, so they work for
-both project sites (`username.github.io/repository-name`) and user sites.
+## Files
 
-## Project files
-
-- `index.html` — page structure and content
-- `portfolio.css` — visual design, responsive styles, and theme tokens
-- `portfolio.js` — theme toggle and interactive effects
-- `flyrank.html` — standalone FlyRank content-refresh case study, linked from the portfolio
-
+- `index.html` — page content and structure
+- `portfolio.css` — responsive layout and visual styles
+- `portfolio.js` — mobile navigation interaction
